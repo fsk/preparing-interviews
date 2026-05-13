@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: nplusoneproblem
+  datasource:
+    url: jdbc:postgresql://localhost:2345/nplusone
+    username: postgres
+    password: postgres
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        format_sql: true
+        generate_statistics: true
+    show-sql: true
+
+logging:
+  level:
+    org.hibernate.SQL: DEBUG
+    org.hibernate.orm.jdbc.bind: TRACE
+    org.hibernate.stat: DEBUG

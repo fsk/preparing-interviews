@@ -1,0 +1,10 @@
+services:
+  postgres:
+    image: postgres:16
+    container_name: locking-postgres
+    environment:
+      POSTGRES_DB: lockingdb
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - "3456:5432"
